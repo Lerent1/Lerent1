@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="260" viewBox="0 0 854 260" fill="none">
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 42px;
+      font-weight: 700;
+      fill: #ffffff;
+      animation: textGlow 4s ease-in-out infinite;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 500;
+      fill: #f5d0fe;
+      letter-spacing: 0.8px;
+    }
+    .orbit-ring {
+      animation: dashFlow 8s linear infinite;
+    }
+    @keyframes dashFlow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -360; }
+    }
+    @keyframes textGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.78; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="48%" stop-color="#7e22ce" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="50%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+    <filter id="softGlow" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer breathing glow ellipse -->
+  <ellipse cx="427" cy="130" rx="312" ry="104" fill="url(#bgGrad)" opacity="0.24" filter="url(#softGlow)">
+    <animate attributeName="rx" values="304;322;304" dur="6s" repeatCount="indefinite" />
+    <animate attributeName="ry" values="98;110;98" dur="6s" repeatCount="indefinite" />
+  </ellipse>
+
+  <!-- Flowing neon orbital ring -->
+  <ellipse class="orbit-ring" cx="427" cy="130" rx="305" ry="102" stroke="url(#ringGrad)" stroke-width="2" stroke-dasharray="24 12" opacity="0.75">
+    <animate attributeName="rx" values="302;310;302" dur="6s" repeatCount="indefinite" />
+    <animate attributeName="ry" values="98;106;98" dur="6s" repeatCount="indefinite" />
+  </ellipse>
+
+  <!-- Main morphing liquid oval enclosing the full name -->
+  <path fill="url(#bgGrad)" opacity="0.96">
+    <animate
+      attributeName="d"
+      dur="9s"
+      repeatCount="indefinite"
+      values="
+        M 427 32 C 600 32, 722 68, 722 130 C 722 192, 600 228, 427 228 C 254 228, 132 192, 132 130 C 132 68, 254 32, 427 32 Z;
+        M 427 26 C 618 36, 730 76, 718 134 C 706 196, 588 232, 427 224 C 242 232, 124 188, 136 126 C 148 64, 258 22, 427 26 Z;
+        M 427 36 C 590 24, 714 66, 726 126 C 736 188, 610 234, 427 230 C 262 226, 140 194, 128 134 C 118 72, 248 34, 427 36 Z;
+        M 427 32 C 600 32, 722 68, 722 130 C 722 192, 600 228, 427 228 C 254 228, 132 192, 132 130 C 132 68, 254 32, 427 32 Z
+      "
+    />
+  </path>
+
+  <!-- Subtle outer orbit track -->
+  <ellipse cx="427" cy="130" rx="322" ry="110" stroke="url(#ringGrad)" stroke-width="1" stroke-opacity="0.35" />
+
+  <!-- Floating accent particles -->
+  <circle cx="176" cy="96" r="4" fill="#f472b6" opacity="0.85">
+    <animate attributeName="cy" values="96;82;96" dur="4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.35;0.95;0.35" dur="4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="678" cy="164" r="5" fill="#c084fc" opacity="0.85">
+    <animate attributeName="cy" values="164;178;164" dur="5s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.35;0.95;0.35" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="656" cy="86" r="3" fill="#ffffff" opacity="0.65">
+    <animate attributeName="cy" values="86;76;86" dur="3.6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="204" cy="170" r="3" fill="#ffffff" opacity="0.65">
+    <animate attributeName="cy" values="170;180;170" dur="4.4s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Primary glowing circle orbiting outside -->
+  <g filter="url(#softGlow)">
+    <circle cx="0" cy="0" r="11" fill="#ec4899" opacity="0.45" />
+    <circle cx="0" cy="0" r="6" fill="#f472b6" />
+    <circle cx="0" cy="0" r="2.5" fill="#ffffff" />
+    <animateMotion dur="6s" repeatCount="indefinite" path="M 427 20 A 322 110 0 1 1 427 240 A 322 110 0 1 1 427 20 Z" />
+  </g>
+
+  <!-- Secondary purple circle orbiting opposite side -->
+  <g filter="url(#softGlow)">
+    <circle cx="0" cy="0" r="8" fill="#a855f7" opacity="0.4" />
+    <circle cx="0" cy="0" r="4.2" fill="#c084fc" />
+    <circle cx="0" cy="0" r="1.8" fill="#ffffff" />
+    <animateMotion dur="6s" begin="-3s" repeatCount="indefinite" path="M 427 20 A 322 110 0 1 1 427 240 A 322 110 0 1 1 427 20 Z" />
+  </g>
+
+  <!-- Centered Name & Role inside the enclosing shape -->
+  <text x="427" y="122" text-anchor="middle" dominant-baseline="middle" class="title">Nguyen Tuan Minh</text>
+  <text x="427" y="164" text-anchor="middle" dominant-baseline="middle" class="subtitle">Java Backend Developer</text>
+</svg>
