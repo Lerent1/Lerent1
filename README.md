@@ -100,27 +100,27 @@ I am **Nguyen Tuan Minh**, a **Java Backend Developer** with a strong foundation
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/synthwave/0-profile-details.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/jolly/0-profile-details.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/default/0-profile-details.svg" />
-    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/synthwave/0-profile-details.svg" width="100%" alt="GitHub Profile Details" />
+    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/jolly/0-profile-details.svg" width="100%" alt="GitHub Profile Details" />
   </picture>
 </div>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/synthwave/3-stats.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/jolly/3-stats.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/default/3-stats.svg" />
-    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/synthwave/3-stats.svg" width="32%" alt="GitHub Stats" />
+    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/jolly/3-stats.svg" width="32%" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/synthwave/1-repos-per-language.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/jolly/1-repos-per-language.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/default/1-repos-per-language.svg" />
-    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/synthwave/1-repos-per-language.svg" width="32%" alt="Repos Per Language" />
+    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/jolly/1-repos-per-language.svg" width="32%" alt="Repos Per Language" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/synthwave/2-most-commit-language.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/jolly/2-most-commit-language.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/default/2-most-commit-language.svg" />
-    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/synthwave/2-most-commit-language.svg" width="32%" alt="Most Commit Language" />
+    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/jolly/2-most-commit-language.svg" width="32%" alt="Most Commit Language" />
   </picture>
 </p>
 
