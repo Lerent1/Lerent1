@@ -100,27 +100,27 @@ I am **Nguyen Tuan Minh**, a **Java Backend Developer** with a strong foundation
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/0-profile-details.svg" />
-    <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="GitHub Profile Details" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/github_dark/0-profile-details.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/default/0-profile-details.svg" />
+    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="GitHub Profile Details" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/3-stats.svg" />
-    <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="175" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/github_dark/3-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/default/3-stats.svg" />
+    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/github_dark/3-stats.svg" height="175" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/1-repos-per-language.svg" />
-    <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" height="175" alt="Repos Per Language" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/default/1-repos-per-language.svg" />
+    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" height="175" alt="Repos Per Language" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/2-most-commit-language.svg" />
-    <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="175" alt="Most Commit Language" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/default/2-most-commit-language.svg" />
+    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" height="175" alt="Most Commit Language" />
   </picture>
 </div>
 
@@ -134,9 +134,9 @@ I am **Nguyen Tuan Minh**, a **Java Backend Developer** with a strong foundation
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/output/github-contribution-grid-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lerent1/Lerent1/output/github-contribution-grid-snake.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/Lerent1/Lerent1/output/github-contribution-grid-snake-dark.svg?v=2" alt="GitHub Contribution Snake" />
   </picture>
 </div>
 
